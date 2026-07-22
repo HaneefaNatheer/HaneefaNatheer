@@ -120,8 +120,11 @@ Status: ✅ Completed
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HaneefaNatheer&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaneefaNatheer&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=HaneefaNatheer&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=HaneefaNatheer&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
@@ -179,7 +182,7 @@ Status: ✅ Completed
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=HaneefaNatheer&theme=tokyonight&no-frame=true&margin-w=10"/>
+<img src="https://github-readme-stats.vercel.app/api?username=HaneefaNatheer&show_icons=true&theme=tokyonight"/>
 </p>
 
 ---
